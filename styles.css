@@ -1,0 +1,72 @@
+.fast-boot-summary {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+	gap: 8px;
+	margin-bottom: 16px;
+}
+
+.fast-boot-stat-card {
+	padding: 10px 12px;
+	border-radius: 8px;
+	background: var(--background-secondary);
+	border: 1px solid var(--background-modifier-border);
+}
+
+.fast-boot-stat-label {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+	margin-bottom: 2px;
+}
+
+.fast-boot-stat-value {
+	font-size: var(--font-ui-large);
+	font-weight: 600;
+	color: var(--text-normal);
+}
+
+.fast-boot-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 999px;
+	font-size: var(--font-ui-smallest);
+	font-weight: 500;
+	margin-right: 6px;
+	background: var(--background-secondary-alt);
+	color: var(--text-muted);
+}
+
+.fast-boot-badge-loaded {
+	background: rgba(var(--color-green-rgb), 0.16);
+	color: var(--color-green);
+}
+
+.fast-boot-badge-pending {
+	background: rgba(var(--color-yellow-rgb), 0.16);
+	color: var(--color-yellow);
+}
+
+.fast-boot-badge-error {
+	background: rgba(var(--color-red-rgb), 0.16);
+	color: var(--color-red);
+}
+
+.fast-boot-search-bar {
+	margin-bottom: 12px;
+}
+
+.fast-boot-plugin-row .setting-item-name {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	flex-wrap: wrap;
+}
+
+.fast-boot-note {
+	padding: 10px 12px;
+	border-radius: 6px;
+	background: var(--background-secondary);
+	border-left: 3px solid var(--interactive-accent);
+	font-size: var(--font-ui-small);
+	color: var(--text-muted);
+	margin-bottom: 16px;
+}

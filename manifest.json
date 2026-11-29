@@ -1,0 +1,9 @@
+{
+  "id": "fast-boot",
+  "name": "Fast Boot",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Reduce Obsidian cold-start loading time by deferring non-essential community plugins into staggered background tiers after the workspace is ready.",
+  "author": "ROHIT-NAHAR",
+  "isDesktopOnly": false
+}
